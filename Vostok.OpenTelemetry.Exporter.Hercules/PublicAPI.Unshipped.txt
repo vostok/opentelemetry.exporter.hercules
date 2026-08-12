@@ -1,0 +1,2 @@
+Vostok.OpenTelemetry.Exporter.Hercules.HerculesActivityExporterOptions.ApiKey.get -> string?
+Vostok.OpenTelemetry.Exporter.Hercules.HerculesActivityExporterOptions.ApiKey.set -> void
