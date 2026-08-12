@@ -17,6 +17,11 @@ public class HerculesActivityExporterOptions
     public IFormatProvider? FormatProvider { get; set; }
 
     /// <summary>
+    /// API key to use for the Hercules stream.
+    /// </summary>
+    public string? ApiKey { get; set; }
+
+    /// <summary>
     /// Enable or disable activity exporting.
     /// </summary>
     /// <remarks>Default value is true.</remarks>
